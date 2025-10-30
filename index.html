@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DataHaven</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Roboto', sans-serif; }
+    body { background-color: #0a0a0a; color: #f0f0f0; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    nav { position: fixed; top: 0; width: 100%; background: rgba(10,10,10,0.85); display: flex; justify-content: space-between; align-items: center; padding: 1rem 3rem; z-index: 1000; }
+    nav .logo { font-weight: 700; font-size: 1.5rem; color: #4cafeb; }
+    nav ul { display: flex; list-style: none; gap: 2rem; }
+    nav ul li a:hover { color: #4cafeb; }
+    header { height: 100vh; background: url('https://drive.google.com/uc?export=view&id=1b1sSAz4NDbUUTMEih0WlCCAcvWo8XE5O') center/cover no-repeat; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; }
+    header::after { content: ""; position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(0,0,0,0.6); }
+    header .content { position: relative; z-index: 1; max-width: 900px; }
+    header h1 { font-size: 3rem; margin-bottom: 1rem; color: #4cafeb; }
+    header p { font-size: 1.3rem; margin-bottom: 2rem; }
+    header .btn { padding: 0.8rem 2rem; background: #4cafeb; color: #fff; border: none; font-size: 1rem; cursor: pointer; border-radius: 5px; transition: 0.3s; }
+    header .btn:hover { background: #3a8adf; }
+
+    section { padding: 5rem 3rem; max-width: 1200px; margin: auto; }
+    section h2 { font-size: 2.2rem; margin-bottom: 1.5rem; color: #4cafeb; }
+    section p { margin-bottom: 1rem; color: #e0e0e0; }
+    .feature { background: #111; padding: 2rem; border-radius: 10px; margin-bottom: 2rem; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+
+    footer { background: #111; text-align: center; padding: 2rem 1rem; margin-top: 3rem; color: #888; }
+
+    /* Moose & Owl */
+    .moose, .owl { position: absolute; width: 100px; opacity: 0.85; }
+    .moose { bottom: 10px; left: 10px; }
+    .owl { top: 10px; right: 10px; }
+
+    @media(max-width:768px){
+        nav ul { flex-direction: column; background: rgba(10,10,10,0.95); position: absolute; top: 100%; left: 0; width: 100%; display: none; }
+        nav ul.active { display: flex; }
+        nav .menu-toggle { display: block; cursor: pointer; color: #4cafeb; }
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <div class="logo">DataHaven</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#usecases">Use Cases</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header id="home">
+    <img src="moose-cartoon.png" class="moose" alt="Moose">
+    <img src="owl-cartoon.png" class="owl" alt="Owl">
+    <div class="content">
+        <h1>🔮 Artificial Intelligence: Storage aur Sharing of AI Training Models</h1>
+        <p>Decentralized, tamper-proof aur verifiable AI model storage with privacy & compliance.</p>
+        <button class="btn">Join DataHaven</button>
+    </div>
+</header>
+
+<section id="about">
+    <h2>About DataHaven</h2>
+    <p>Jaise-jaise AI models innovation ka core ban rahe hain, logon ke mann mein control, censorship aur integrity ke concerns badh rahe hain. Centralized AI model providers kabhi bhi decide kar sakte hain ki kaun sa model ya response allow hoga — isse bias aur accessibility ka issue banta hai.</p>
+    <p>AI developers ko ek aise system ki zarurat hai jahan unke models unchanged aur verifiable rahein jab wo inference ke liye distribute kiye jaayein.</p>
+</section>
+
+<section id="features">
+    <h2>Features</h2>
+    <div class="feature">
+        <h3>💾 Tamper-Proof Storage</h3>
+        <p>DataHaven Merkle Tries ka use karta hai data verify karne ke liye. Har AI model ko hashed parts mein tod kar Merkle Trie banaya jaata hai — root hash on-chain store hota hai.</p>
+    </div>
+    <div class="feature">
+        <h3>🗄️ Storage Providers</h3>
+        <p>Main Storage Providers (fast retrieval) aur Backup Storage Providers (encrypted replicas) available hain.</p>
+    </div>
+    <div class="feature">
+        <h3>🔐 Proof of Integrity</h3>
+        <p>Model creator verify kar sakta hai ki inference mein use hua model wahi hai jo originally upload kiya gaya tha.</p>
+    </div>
+    <div class="feature">
+        <h3>🧠 Federated Learning & Fine-Tuning Verification</h3>
+        <p>Training datasets aur fine-tuning logs store kiye jaate hain taaki malicious changes detect ho sake.</p>
+    </div>
+    <div class="feature">
+        <h3>💻 Verifiable AI-Generated Code & Software Artifacts</h3>
+        <p>On-chain code hashing, versioning aur tamper-proof testing provide ki jaati hai.</p>
+    </div>
+    <div class="feature">
+        <h3>🛡️ Privacy of AI Agent Data</h3>
+        <p>End-to-end encryption aur smart contract access control ensure karta hai ki data private rahe.</p>
+    </div>
+    <div class="feature">
+        <h3>💰 Decentralized Data Marketplaces</h3>
+        <p>Data tokenization, AI agents trading aur fair compensation ka solution.</p>
+    </div>
+    <div class="feature">
+        <h3>🧾 Data Provenance Tracking</h3>
+        <p>On-chain proofs aur tamper tracking se AI-generated content ka origin verify hota hai.</p>
+    </div>
+</section>
+
+<section id="usecases">
+    <h2>Use Cases</h2>
+    <p>Finance, Healthcare, Biotech, NFTs, DeFi, Real Estate aur AI DAOs me secure storage aur verifiable data solutions.</p>
+</section>
+
+<section id="contact">
+    <h2>Contact / Join</h2>
+    <p>Interested in joining DataHaven? Reach out to us!</p>
+    <form>
+        <input type="text" placeholder="Your Name" required style="padding:0.5rem;margin-bottom:0.5rem;width:100%;border-radius:5px;border:none;">
+        <input type="email" placeholder="Your Email" required style="padding:0.5rem;margin-bottom:0.5rem;width:100%;border-radius:5px;border:none;">
+        <textarea placeholder="Message" required style="padding:0.5rem;margin-bottom:0.5rem;width:100%;border-radius:5px;border:none;"></textarea>
+        <button type="submit" class="btn">Send</button>
+    </form>
+</section>
+
+<footer>
+    &copy; 2025 DataHaven. All Rights Reserved.
+</footer>
+
+</body>
+</html>
